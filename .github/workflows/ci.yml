@@ -7,7 +7,7 @@ jobs:
       file: app-debug
     steps:
       - uses: actions/checkout@v3
-      - uses: actions/cache@v3
+      - uses: actions/cache@v6
         with:
           path: |
             ~/.gradle/caches
